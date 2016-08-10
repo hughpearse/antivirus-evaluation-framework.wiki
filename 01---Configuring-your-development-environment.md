@@ -3,7 +3,7 @@ All of these applications are cross compiled using MinGW running in Wine.
 ## WinE (Windows Emulator)
 
 Create the C drive in wine (first time only, you need to use the GUI for this). 
-> winecfg.exe
+> winecfg
 
 ## Setting up your Compiler
 
