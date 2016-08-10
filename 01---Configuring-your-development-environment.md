@@ -19,6 +19,7 @@ Press "Installation" => "Update Catalogue".
 
 Add the compiler to the PATH variable
 > wine regedit
+
 > HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Environment
 
 Append the following to the PATH variable:
